@@ -1,8 +1,5 @@
 # Offhelm
 
-Offhelm is a platform that runs the applications of your teams. You declare an application in one file in your
-Git repository, and the platform deploys it.
-
 This organization contains the example repositories of the Offhelm tutorials.
 
 | Repository | Content |
